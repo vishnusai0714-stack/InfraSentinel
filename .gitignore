@@ -1,0 +1,19 @@
+# Runtime data: accounts, passwords, scan results, keys (never commit)
+data/*
+!data/organizations.json
+
+# Downloaded tools, build output and stray copies
+bin/
+build/
+dist/
+*.spec
+infrasentinel-agent.py
+infrasentinel-agent.exe
+
+# Python / OS / editor
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+.idea/
+*.log
